@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Fayzibek Barber — мужские стрижки, биозавивка, окрашивание и обучение в Самарканде. Онлайн-запись.">
+  <title>Fayzibek Barber — стиль начинается с деталей</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-line"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Fayzibek Barber — на главную">
+      <span class="brand-mark">F<span>.</span></span>
+      <span class="brand-name">FAYZIBEK <b>BARBER</b></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#about">Обо мне</a>
+      <a href="#education">Обучение</a>
+      <a href="#works">Работы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#booking">Записаться <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> BARBER • SAMARKAND</div>
+        <h1>ТВОЙ СТИЛЬ.<br><span>МОЯ РАБОТА.</span></h1>
+        <p class="hero-text">Не просто стрижка — образ, который подчёркивает характер. Подберу форму, учитывая твои черты лица, тип волос и стиль.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">Записаться на стрижку <span>↗</span></a>
+          <a class="text-link" href="#works">Смотреть работы <span>↓</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4<span>+</span></strong><small>года опыта</small></div>
+          <i></i>
+          <div><strong>10:00–22:00</strong><small>ежедневно</small></div>
+          <i></i>
+          <div><strong>100%</strong><small>внимание к деталям</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo image-frame">
+          <img src="assets/images/fayzibek.jpg" alt="Fayzibek Barber" onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+          <div class="photo-placeholder"><span>F.</span><small>ДОБАВЬ СВОЁ ФОТО</small></div>
+        </div>
+        <div class="hero-stamp"><span>PRECISION</span><b>✳</b><span>STYLE</span></div>
+        <div class="hero-caption">FAYZIBEK<br><span>BARBER</span></div>
+        <div class="hero-index">01 / 05</div>
+      </div>
+      <div class="vertical-note">CRAFTED WITH PRECISION — SAMARKAND</div>
+    </section>
+
+    <section class="ticker" aria-label="Услуги">
+      <div>MEN'S HAIRCUT <span>✳</span> PERSONAL STYLE <span>✳</span> BIO CURL <span>✳</span> COLOR <span>✳</span> EDUCATION <span>✳</span> MEN'S HAIRCUT <span>✳</span> PERSONAL STYLE <span>✳</span></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / ЧТО Я ДЕЛАЮ</div><h2>УСЛУГИ<span>.</span></h2></div>
+        <p>Каждая деталь имеет значение. Выбирай услугу — остальное я беру на себя.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card featured">
+          <div class="service-number">01</div><div class="service-icon">✂</div>
+          <h3>МУЖСКАЯ<br>СТРИЖКА</h3><p>Чистая форма, точные переходы и укладка под твой образ.</p>
+          <div class="service-bottom"><strong>от 100 000 <small>сум</small></strong><a href="#booking" aria-label="Записаться на мужскую стрижку">↗</a></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">02</div><div class="service-icon">〰</div>
+          <h3>БИОЗАВИВКА</h3><p>Текстура и объём, которые помогают создать новый образ.</p>
+          <div class="service-bottom"><strong>от 300 000 <small>сум</small></strong><a href="#booking" aria-label="Записаться на биозавивку">↗</a></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">03</div><div class="service-icon">◒</div>
+          <h3>СЛОЖНОЕ<br>ОКРАШИВАНИЕ</h3><p>Продуманный цвет и аккуратная работа с оттенками.</p>
+          <div class="service-bottom"><strong>от 500 000 <small>сум</small></strong><a href="#booking" aria-label="Записаться на окрашивание">↗</a></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">04</div><div class="service-icon">♛</div>
+          <h3>ОБРАЗ<br>ЖЕНИХА</h3><p>Образ для особенного дня — от стрижки до финальной укладки.</p>
+          <div class="service-bottom"><strong>от 600 000 <small>сум</small></strong><a href="#booking" aria-label="Записаться на образ жениха">↗</a></div>
+        </article>
+      </div>
+      <p class="price-note">* Итоговая стоимость зависит от длины волос и сложности работы. Уточни цену при записи.</p>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-image image-frame">
+        <img src="assets/images/work-1.jpg" alt="Работа Fayzibek Barber" onerror="this.style.display='none';this.parentElement.classList.add('no-image')">
+        <div class="photo-placeholder"><span>✂</span><small>ДОБАВЬ ФОТО СВОЕЙ РАБОТЫ</small></div>
+        <div class="image-tag">THE ART OF DETAIL</div>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow">02 / ОБО МНЕ</div>
+        <h2>ФОРМА.<br>ХАРАКТЕР.<br><span>УВЕРЕННОСТЬ.</span></h2>
+        <p>Я Fayzibek, барбер с четырёхлетним опытом. Для меня хорошая стрижка — это не копирование тренда, а грамотный подбор формы именно под человека.</p>
+        <p>Работаю с разными стилями и типами волос. Объясню, как укладывать волосы дома, чтобы результат радовал не только в кресле барбера.</p>
+        <a class="btn btn-outline" href="https://instagram.com/fayzibek_barber" target="_blank" rel="noopener">Мой Instagram <span>↗</span></a>
+        <div class="signature">Fayzibek<span>.</span></div>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="education-copy">
+        <div class="eyebrow">03 / ПЕРЕДАЮ ОПЫТ</div>
+        <h2>НАУЧИСЬ<br><span>СОЗДАВАТЬ</span><br>СТИЛЬ.</h2>
+        <p>Обучение для тех, кто хочет войти в профессию с нуля или прокачать уже имеющиеся навыки. Практика, техника и внимание к деталям.</p>
+        <ul class="check-list"><li>Обучение с нуля</li><li>Повышение квалификации</li><li>Практический подход</li></ul>
+        <a class="btn btn-primary" href="#booking" data-booking-kind="Обучение">Оставить заявку <span>↗</span></a>
+      </div>
+      <div class="education-art">
+        <div class="education-ring"></div><div class="education-big">F.</div>
+        <div class="education-side">LEARN THE CRAFT<br>MASTER THE DETAILS</div>
+        <div class="education-bottom">FAYZIBEK BARBER<br><span>ACADEMY / SAMARKAND</span></div>
+      </div>
+    </section>
+
+    <section class="section works" id="works">
+      <div class="section-heading">
+        <div><div class="eyebrow">04 / ПОРТФОЛИО</div><h2>МОИ РАБОТЫ<span>.</span></h2></div>
+        <a class="text-link" href="https://instagram.com/fayzibek_barber" target="_blank" rel="noopener">Больше в Instagram ↗</a>
+      </div>
+      <div class="gallery">
+        <div class="gallery-item tall image-frame"><img src="assets/images/work-1.jpg" alt="Стрижка — работа 1" onerror="this.style.display='none';this.parentElement.classList.add('no-image')"><div class="photo-placeholder"><span>01</span><small>ДОБАВЬ ФОТО</small></div><b>01 / PRECISION CUT</b></div>
+        <div class="gallery-item image-frame"><img src="assets/images/work-2.jpg" alt="Стрижка — работа 2" onerror="this.style.display='none';this.parentElement.classList.add('no-image')"><div class="photo-placeholder"><span>02</span><small>ДОБАВЬ ФОТО</small></div><b>02 / CLEAN FADE</b></div>
+        <div class="gallery-item image-frame"><img src="assets/images/work-3.jpg" alt="Стрижка — работа 3" onerror="this.style.display='none';this.parentElement.classList.add('no-image')"><div class="photo-placeholder"><span>03</span><small>ДОБАВЬ ФОТО</small></div><b>03 / NEW LOOK</b></div>
+      </div>
+    </section>
+
+    <section class="why section">
+      <div class="eyebrow">05 / ТВОЙ РЕЗУЛЬТАТ</div>
+      <h2>ПОЧЕМУ ВЫБИРАЮТ <span>МЕНЯ?</span></h2>
+      <div class="why-grid">
+        <div><strong>01</strong><h3>ИНДИВИДУАЛЬНО</h3><p>Подбираю стрижку под форму лица, структуру волос и твой стиль.</p></div>
+        <div><strong>02</strong><h3>ОПЫТ</h3><p>Четыре года практики и постоянное развитие мастерства.</p></div>
+        <div><strong>03</strong><h3>АККУРАТНОСТЬ</h3><p>Внимание к переходам, контурам и каждой мелочи.</p></div>
+        <div><strong>04</strong><h3>ПОНЯТНЫЙ УХОД</h3><p>Покажу, как поддерживать форму и укладывать волосы дома.</p></div>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking">
+      <div class="booking-intro">
+        <div class="eyebrow">06 / ОНЛАЙН-ЗАПИСЬ</div>
+        <h2>ТВОЁ ВРЕМЯ<br><span>ОБНОВИТЬ</span><br>ОБРАЗ.</h2>
+        <p>Заполни форму. После отправки выбери удобный способ передать заявку — Telegram или Instagram Direct. Я подтвержу запись лично.</p>
+        <div class="booking-hours"><span>РАБОТАЮ ЕЖЕДНЕВНО</span><b>10:00 — 22:00</b></div>
+      </div>
+      <form class="booking-form" id="bookingForm">
+        <label>ТВОЁ ИМЯ<input name="name" type="text" placeholder="Как к тебе обращаться?" required maxlength="60"></label>
+        <label>ТЕЛЕФОН ИЛИ TELEGRAM<input name="contact" type="text" placeholder="@username или номер телефона" required maxlength="80"></label>
+        <label>ЧТО ТЕБЯ ИНТЕРЕСУЕТ?
+          <select name="service" id="serviceSelect" required>
+            <option value="" disabled selected>Выбери услугу</option>
+            <option>Мужская стрижка</option><option>Биозавивка</option><option>Сложное окрашивание</option><option>Образ жениха</option><option>Обучение с нуля</option><option>Повышение квалификации</option>
+          </select>
+        </label>
+        <div class="form-row">
+          <label>ДАТА<input name="date" id="bookingDate" type="date" required></label>
+          <label>ВРЕМЯ<select name="time" id="timeSelect" required><option value="" disabled selected>Выбери время</option></select></label>
+        </div>
+        <label>КОММЕНТАРИЙ <span class="optional">(необязательно)</span><textarea name="comment" rows="3" placeholder="Пожелания или детали"></textarea></label>
+        <button class="btn btn-primary submit-btn" type="submit">Подготовить заявку <span>↗</span></button>
+        <p class="form-privacy">Нажимая кнопку, ты готовишь заявку. Отправка произойдёт после подтверждения в выбранном приложении.</p>
+        <div class="success-panel" id="successPanel" hidden>
+          <strong>Заявка подготовлена!</strong><p>Выбери, куда отправить сообщение:</p>
+          <a class="btn btn-primary" id="telegramSend" href="#" target="_blank" rel="noopener">Отправить в Telegram ↗</a>
+          <a class="btn btn-outline" id="instagramSend" href="https://ig.me/m/fayzibek_barber" target="_blank" rel="noopener">Открыть Instagram Direct ↗</a>
+          <button type="button" class="reset-form" id="resetForm">Заполнить ещё раз</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="faq section">
+      <div><div class="eyebrow">ВОПРОСЫ</div><h2>ЕСТЬ<br><span>ВОПРОСЫ?</span></h2></div>
+      <div class="faq-list">
+        <details><summary>Где ты принимаешь?</summary><p>В Самарканде, Узбекистан. Точный адрес и ориентир уточним при подтверждении записи.</p></details>
+        <details><summary>Можно записаться на сегодня?</summary><p>Да, отправь заявку с желаемым временем. Я лично подтвержу, свободно ли это время.</p></details>
+        <details><summary>Цена может измениться?</summary><p>Указаны стартовые цены. Итоговая стоимость зависит от длины волос и сложности работы.</p></details>
+        <details><summary>Как попасть на обучение?</summary><p>Выбери обучение в форме записи и укажи контакт. Я свяжусь с тобой и расскажу подробности.</p></details>
+      </div>
+    </section>
+
+    <section class="contact section" id="contacts">
+      <div class="contact-main"><div class="eyebrow">07 / БУДЕМ НА СВЯЗИ</div><h2>ТВОЙ НОВЫЙ<br><span>ОБРАЗ ЖДЁТ.</span></h2><a class="btn btn-primary" href="#booking">Записаться сейчас ↗</a></div>
+      <div class="contact-details">
+        <div><small>ЛОКАЦИЯ</small><strong>Самарканд, Узбекистан</strong></div>
+        <div><small>ГРАФИК</small><strong>Ежедневно · 10:00–22:00</strong></div>
+        <div><small>INSTAGRAM</small><a href="https://instagram.com/fayzibek_barber" target="_blank" rel="noopener">@fayzibek_barber ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">F<span>.</span></span><span class="brand-name">FAYZIBEK <b>BARBER</b></span></a><span>© <span id="year"></span> FAYZIBEK BARBER. ALL RIGHTS RESERVED.</span><a href="#home">НАВЕРХ ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
